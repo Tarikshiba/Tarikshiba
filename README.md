@@ -16,25 +16,24 @@ Je m'appelle Tariq, mais en ligne c'est **Dr. X**. Je suis étudiant en L1 SIMAC
 
 ## Projets à voir
 
-| Projet | En bref |
-|---|---|
-| [**unchk-offline**](https://github.com/Tarikshiba/unchk-offline) | Télécharge et range hors-ligne les cours Moodle de l'UN-CHK, avec une interface locale ou un terminal. |
-| [**Galass-**](https://github.com/Tarikshiba/Galass-) | Mon deuxième projet pro. |
-| [**atex**](https://github.com/Tarikshiba/atex) | Projet JavaScript. |
+<div align="center">
+
+<a href="https://github.com/Tarikshiba/rekdem-platform"><img src="card-rekdem.png" alt="REKDEM" width="49%" /></a>
+<a href="https://github.com/Tarikshiba/atexly"><img src="card-atexly.png" alt="ATEXLY" width="49%" /></a>
+<a href="https://github.com/Tarikshiba/otaku-verse"><img src="card-otaku-verse.png" alt="Otaku Verse" width="49%" /></a>
+<a href="https://github.com/Tarikshiba/unchk-offline"><img src="card-unchk-offline.png" alt="UNCHK-OFFLINE" width="49%" /></a>
+
+</div>
 
 ## Technologies
 
-![Python](https://img.shields.io/badge/Python-0066FF?style=for-the-badge&logo=python&logoColor=white&labelColor=111111)
-![JavaScript](https://img.shields.io/badge/JavaScript-0066FF?style=for-the-badge&logo=javascript&logoColor=white&labelColor=111111)
-![TypeScript](https://img.shields.io/badge/TypeScript-0066FF?style=for-the-badge&logo=typescript&logoColor=white&labelColor=111111)
-![HTML](https://img.shields.io/badge/HTML-0066FF?style=for-the-badge&logo=html5&logoColor=white&labelColor=111111)
-![CSS](https://img.shields.io/badge/CSS-0066FF?style=for-the-badge&logo=css3&logoColor=white&labelColor=111111)
-![Flutter](https://img.shields.io/badge/Flutter-0066FF?style=for-the-badge&logo=flutter&logoColor=white&labelColor=111111)
-![Git](https://img.shields.io/badge/Git-0066FF?style=for-the-badge&logo=git&logoColor=white&labelColor=111111)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,dart,flutter,nextjs,nestjs,postgres,supabase,git&perline=12" alt="Technologies" />
+</p>
 
 ## Me contacter
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0066FF?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=111111)](https://tarikshiba.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0066FF?style=for-the-badge&labelColor=111111)](https://tarikshiba.github.io)
 
 <!-- Ajoute ici tes autres liens (YouTube, TikTok, WhatsApp, email) sur le même modèle :
 [![YouTube](https://img.shields.io/badge/YouTube-0066FF?style=for-the-badge&logo=youtube&logoColor=white&labelColor=111111)](TON_LIEN) -->
